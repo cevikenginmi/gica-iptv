@@ -1,6 +1,6 @@
 {
-  "versionCode": 938699,
-  "versionName": "4.1.12032119",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=938699",
-  "notlar": "• Uygulama içi güncelleme\n• Ayarlar › Ana sayfa düzeni: sıraları göster/gizle, sırala, kategori ekle\n• Tam ekranda yarı şeffaf kanal listesi\n• Önizleme artık kanal adlarını örtmüyor"
+  "versionCode": 938710,
+  "versionName": "4.1.12032130",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=938710",
+  "notlar": "• Tampon artık 30 saniyeye kadar ayarlanabiliyor (oynatıcıdaki ⏱ düğmesi / Ayarlar › Tampon)\n• Otomatik tampon sık takılmada 30 sn'ye kadar büyüyor"
 }
