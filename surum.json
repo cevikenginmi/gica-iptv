@@ -1,6 +1,6 @@
 {
-  "versionCode": 938710,
-  "versionName": "4.1.12032130",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=938710",
-  "notlar": "• Tampon artık 30 saniyeye kadar ayarlanabiliyor (oynatıcıdaki ⏱ düğmesi / Ayarlar › Tampon)\n• Otomatik tampon sık takılmada 30 sn'ye kadar büyüyor"
+  "versionCode": 939751,
+  "versionName": "4.1.12041451",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=939751",
+  "notlar": "• Filmlerde kumandanın ses tuşları artık çalışıyor (Dolby ses cihazda çözülüyor)\n• Ayarlar › Dolby / DTS ses: istersen sesi eskisi gibi TV'ye aktarabilirsin\n• Güncelleme indirmesine eski dosya koruması"
 }
