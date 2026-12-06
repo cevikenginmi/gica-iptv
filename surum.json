@@ -1,6 +1,6 @@
 {
-  "versionCode": 939751,
-  "versionName": "4.1.12041451",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=939751",
-  "notlar": "• Filmlerde kumandanın ses tuşları artık çalışıyor (Dolby ses cihazda çözülüyor)\n• Ayarlar › Dolby / DTS ses: istersen sesi eskisi gibi TV'ye aktarabilirsin\n• Güncelleme indirmesine eski dosya koruması"
+  "versionCode": 943124,
+  "versionName": "4.1.12062304",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=943124",
+  "notlar": "• Tam ekran (immersive): üst ve alt sistem çubukları gizli\n• Araç ekranında kenardan kaydırınca çıkan çubuklar birkaç saniyede kendiliğinden çekilir"
 }
