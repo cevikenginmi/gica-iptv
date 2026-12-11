@@ -1,6 +1,6 @@
 {
-  "versionCode": 943124,
-  "versionName": "4.1.12062304",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=943124",
-  "notlar": "• Tam ekran (immersive): üst ve alt sistem çubukları gizli\n• Araç ekranında kenardan kaydırınca çıkan çubuklar birkaç saniyede kendiliğinden çekilir"
+  "versionCode": 950081,
+  "versionName": "4.1.12111901",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=950081",
+  "notlar": "• Listem'den Ana sayfa'ya dönünce sağ ok ile içeriğe geçilemeyen hata düzeltildi"
 }
