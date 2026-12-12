@@ -1,6 +1,6 @@
 {
-  "versionCode": 950081,
-  "versionName": "4.1.12111901",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=950081",
-  "notlar": "• Listem'den Ana sayfa'ya dönünce sağ ok ile içeriğe geçilemeyen hata düzeltildi"
+  "versionCode": 951199,
+  "versionName": "4.1.12121339",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=951199",
+  "notlar": "• Ana sayfada imleç her sıraya girişte ilk karttan başlar (yukarı/aşağı ok, menüden sağ ok)"
 }
