@@ -1,6 +1,6 @@
 {
-  "versionCode": 958131,
-  "versionName": "4.1.12170911",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=958131",
-  "notlar": "• Canlı TV / Diziler: kanallardan sola dönünce seçili klasöre gelinir\n• Diziler ilk tıklamada liste paneli açılır"
+  "versionCode": 958193,
+  "versionName": "4.1.12171013",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=958193",
+  "notlar": "• Kanallarda sola basınca menü yerine soldaki listede seçili klasöre geçilir"
 }
