@@ -1,6 +1,6 @@
 {
-  "versionCode": 967553,
-  "versionName": "4.1.12232213",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=967553",
-  "notlar": "• Canlı TV tam ekranda OK: kanal listesi açılır, imleç açık kanalın üstünde\n• Açık kanalda tekrar OK: kontrol çubuğu"
+  "versionCode": 967574,
+  "versionName": "4.1.12232234",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=967574",
+  "notlar": "• Yeni: Maç Merkezi. Şimdi oynanan ve yaklaşan maçlar ana sayfada tek sırada\n• Maça OK: izle, uzun bas: başka maçla yan yana aç\n• Ayarlar › Maç Merkezi: yayın akışı doluluk raporu"
 }
