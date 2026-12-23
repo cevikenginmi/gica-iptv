@@ -1,6 +1,6 @@
 {
-  "versionCode": 959648,
-  "versionName": "4.1.12181028",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=959648",
-  "notlar": "• Bölünmüş ekran: tam ekran kanal listesinde kanala uzun bas › Yanına ekle; iki kanal yan yana\n• ◀ ▶ ses/seçim, ▲ ▼ kanal, OK seçili tam ekran, Geri bölmeyi kapatır"
+  "versionCode": 967553,
+  "versionName": "4.1.12232213",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=967553",
+  "notlar": "• Canlı TV tam ekranda OK: kanal listesi açılır, imleç açık kanalın üstünde\n• Açık kanalda tekrar OK: kontrol çubuğu"
 }
