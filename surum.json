@@ -1,6 +1,6 @@
 {
-  "versionCode": 968485,
-  "versionName": "4.1.12241345",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=968485",
-  "notlar": "• Düzeltildi: Canlı TV'ye yeniden girince OK kanal listesini açmıyordu\n• Maç Merkezi boşken nedenini yazıyor, OK ile ayrıntı açılıyor\n• Maç Merkezi daha çok maç adını tanıyor, spor yayınlarını da gösteriyor"
+  "versionCode": 968694,
+  "versionName": "4.1.12241714",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=968694",
+  "notlar": "• Maç Merkezi artık bütün spor gruplarını tarıyor (60 kanal sınırı kalktı)\n• Ayarlar › Maç Merkezi › Taranan kanallar: her kanalın akış durumu"
 }
