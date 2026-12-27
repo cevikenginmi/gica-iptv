@@ -1,6 +1,6 @@
 {
-  "versionCode": 968694,
-  "versionName": "4.1.12241714",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=968694",
-  "notlar": "• Maç Merkezi artık bütün spor gruplarını tarıyor (60 kanal sınırı kalktı)\n• Ayarlar › Maç Merkezi › Taranan kanallar: her kanalın akış durumu"
+  "versionCode": 972757,
+  "versionName": "4.1.12271257",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=972757",
+  "notlar": "Maç Merkezi: kanal kanal yayın akışı alınamazsa sunucunun toplu akış dosyası kullanılıyor. Maç bulunamazsa nedeni ekranda yazıyor."
 }
