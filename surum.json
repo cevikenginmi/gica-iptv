@@ -1,6 +1,6 @@
 {
-  "versionCode": 972757,
-  "versionName": "4.1.12271257",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=972757",
-  "notlar": "Maç Merkezi: kanal kanal yayın akışı alınamazsa sunucunun toplu akış dosyası kullanılıyor. Maç bulunamazsa nedeni ekranda yazıyor."
+  "versionCode": 972766,
+  "versionName": "4.1.12271306",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=972766",
+  "notlar": "• Geri tuşu her ekranda bir önceki yere, imlecin bırakıldığı karta dönüyor\n• Favori ekleyince / geçmişten silince imleç yerinde kalıyor"
 }
