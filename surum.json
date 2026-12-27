@@ -1,6 +1,6 @@
 {
-  "versionCode": 972798,
-  "versionName": "4.1.12271338",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=972798",
-  "notlar": "Maç Merkezi artık ücretsiz Türkiye yayın akışını da kullanıyor: sağlayıcı akış vermese bile maçlar listelenir. Canlı TV'de şimdi / sonra bilgisi de aynı kaynaktan gelir."
+  "versionCode": 972834,
+  "versionName": "4.1.12271414",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=972834",
+  "notlar": "• Yukarı tuşuna basınca imleç artık her zaman üst sıranın ilk kartına gidiyor"
 }
