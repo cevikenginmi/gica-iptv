@@ -1,6 +1,6 @@
 {
-  "versionCode": 973085,
-  "versionName": "4.1.12271825",
-  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=973085",
-  "notlar": "• Film ve dizilerde Türkçe seslendirme varsa o seçilir, altyazı kendiliğinden kapanır\n• Yeni logo: Gicaiptv+\n• Yedek yayın: donan kanalda aynı kanalın başka yayınına geçer\n• Telefonla yaz: arama ve giriş ekranındaki kodu telefonla okut\n• Ne izlesem?: sol menüden film / dizi önerisi"
+  "versionCode": 974094,
+  "versionName": "4.1.12281114",
+  "apk": "https://raw.githubusercontent.com/cevikenginmi/gica-iptv/main/GicaIPTV4.apk?v=974094",
+  "notlar": "Reklam molası: canlı kanalda OK'e uzun bas, kanalın köşede sürerken başka kanala bak.\nJenerik atlama: dizide ✂ Jenerik ile bir kez öğret, diğer bölümlerde geç.\nTelefondan kumanda: Ayarlar'daki kodu okut, kanalı telefondan aç.\nGece sesi: gürültü kısılır, konuşma öne çıkar."
 }
